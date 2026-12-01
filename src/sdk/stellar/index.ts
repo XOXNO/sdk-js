@@ -36,3 +36,5 @@ export type {
 // import from '@xoxno/sdk-js/stellar-lending' when decoding contract errors.
 export { mapSorobanError } from '../../utils/soroban-errors'
 export type { MapSorobanErrorOptions } from '../../utils/soroban-errors'
+
+export * from './governance-wire'
